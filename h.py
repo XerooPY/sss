@@ -20,3 +20,6 @@ def update():
         print(f"Update failed: {e}")
 
 update()
+
+
+input("hi")
